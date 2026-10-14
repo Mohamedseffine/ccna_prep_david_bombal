@@ -10,8 +10,14 @@ other transport layer protocol in addition to TCP and UDP
 MSS and path MTU discovery in TCP IPv4 and IPv6
 flow control in TCP
 DTP
+CDP
 VTP
 Ephemeral ports
 802.1q encapsulation
 trunking
 loopback addresses in networking devices
+subinterfaces and multivlan routing
+difference between layer 2 and multilayer switches
+defferent types of switches
+ISL 
+VLANs servers and clients
