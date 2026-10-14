@@ -1,0 +1,17 @@
+RFC1149
+RFC1918
+baseband signaling
+routers bridges switches hubs
+half/full duplex in hardware
+csma cd csma ca in wired and wireless networks
+why is it not permitted to remove a physical interface in a router/switch 
+IP connectionlessness 
+other transport layer protocol in addition to TCP and UDP
+MSS and path MTU discovery in TCP IPv4 and IPv6
+flow control in TCP
+DTP
+VTP
+Ephemeral ports
+802.1q encapsulation
+trunking
+loopback addresses in networking devices

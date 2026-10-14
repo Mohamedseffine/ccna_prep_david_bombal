@@ -1,0 +1,81 @@
+a network is two or more devices connected to each other and communicate with each other to share data and resources
+
+10base2 aka thin ethernet and 10base5 aka thick ethernet are both early ethrenet standards that use coaxial cables 10base2 supports cable length up to 185 meters and allow for up to 30 devices, and 10base5 supports cable length up to 500 meters and can connect up to 100 devices  
+
+
+10baseT and it's successors are the new version of linking cables that use twisted-pair cables with rj45 connectors to connect machines via ethernet it can go up to 100 meters
+
+
+10 : speed of 10 Mega bits per second
+base: baseband signaling which means only one signal can be sent across a network at a time
+2,5: cables length 500 meters for 5 and 185 meters for 2
+T:refers to twisted-pair cabling 
+
+unicast : one to one communication one device communicating with one other device
+broadcast: one to all communication one devices comminicationg with all other devices at the same time
+multicast: one to many communication it is a message sent to a subgroup of people
+
+
+ipconfig /all: shows the all network configs
+switch commands:
+en : to enable modificatin mod
+config t : to start config mode
+end: to end config mode
+disable: to return to uder mod
+show version : show router infos
+show mac ADress-table: show mac adress tables
+hostname new_name: change the name of the switch
+
+
+mac address: media access control address it is a unique static identifier for each device in the world used to uniquely identify the devices on a network
+
+arp : address resolution protocol used to link ip addresses to mac addresses it works in the second layers data linking
+
+Network Protocol: it is a set of rules that defines how data is formatted and processed allowing computers with different hardware and software to communicate effectively it works like a common language ensuring seamless data exchange across a network  
+
+
+OSI model Open System Interconnection model: created by ISO (international standarisation organisation) is a standard model for the functions of telecommunication or computing systems separating it into 7 distinct layers  created to create a standard for all systems to communicate over a network.
+
+OSI model layers :
+1*-Physical:transmits raw bitstreams as electrical, optical, or radio signals over physical media like cables or wireless(WIFI, Ethernet, Optic fibre)
+2*-Data Link: manages mac addressing farming and error correction between directly connected devices(ARP)
+3*-Network:provides logical addressing and determines the best route through the network(IP addressing)
+4*-Transport:supports communication between end devices across a diverse network(TCP, UDP)
+5*-Session:
+6*-Presentation:
+7*-Application:
+
+Original TCP IP model RFC1122: 
+
+
+TCP IP model layers:
+1*-Link:
+2*-Internet:
+3*-Transport: 
+4*-Application:
+
+Hybrid model layers:
+1*-Physical:transmits raw bitstreams as electrical, optical or radio signals over physical media like cables or wireless(wifi, optic fibre, ethernet) (bits)
+2*-Data Link:manages physical addressing farming and error correction between directly connected devices(ARP)(frames)
+3*-Network: provides logical addressing and determines the best route through the network(IP addressing)(packets)
+4*-Transport: supports communication between end devices across a diverse network(TCP/UDP)(segments)
+5*-Application: represents the data users, encodes and controls the dialog(HTTP, FTP, TFTP, ETC...)(data)
+
+FCS Frame Check Sequences: added in the linking layer in order to preserve data from corruption:
+
+IPv4: is a connectionless (mean there is no sessin created when transfering data) Layer 3 or network layer protocol
+IPv4 Address classes:
+*unicast classes:
+class A: (0 => 127) all IPs must start with binary 0 goes from 00000001 to 01111111 for example: 01001011.10101010.01010101.00110001 ,excluding : 00000000 the host address and 01111111 the loop back address , the first 8 bits are the network  id and the rest 24 bits are the host id  
+class B: (128=> 191)all IPs must start with binary 10  for example: 10101010.11100011.10110110.00011101, the first 16 bits are reserved for network id and the rest is for host id
+class C: (192 => 223) starts with binary 110 the first 24 bits in networkk id and the last 8 bits is the host id 
+*multicast calss:
+class D: (224 => 139) starts with binary 1110  usually used by routing protocols such as L OSPF and RIP
+*experimental and research classes:
+class E: (240 => 255) starts with binary 1111
+special IPv4 addresses:
+* directed broadcast address: used by hosts to send data to all devices on a specific subnet or a network th entire host portion is 1s (11111111) example : network = 172.31.0.0 broadcast address = 172.31.255.255  
+* local broadcast address: 255.255.255.255 used to send data to all devices in a private network
+
+classless inter domain routing: CIDR
+
