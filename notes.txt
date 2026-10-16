@@ -21,3 +21,4 @@ difference between layer 2 and multilayer switches
 defferent types of switches
 ISL 
 VLANs servers and clients
+native vlan
